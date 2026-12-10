@@ -1,6 +1,6 @@
 ---
 week: 1
-neptun: PÓTOLD_A_SAJÁT_KÓDOD
+neptun: WD7TOP
 ---
 
 # 1. hét – Problémafelvetés és célok
