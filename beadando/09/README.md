@@ -23,3 +23,6 @@ A következő lépés az lenne, hogy a prototípust olyan nézőkkel próbáljam
 
 Figma:
 https://www.figma.com/design/whTXqnORInKhxX3cO2vVx4/Football-Explained-–-Mobile-App
+
+FigJam – a 9. heti döntési napló a közös board különálló részén található:
+https://www.figma.com/board/j74FUsuklKD5gosF69GUOy/Football-Explained-%E2%80%93-02-%E2%80%93-Kutat%C3%A1s?node-id=0-1&t=r24YlEuFY5GXyu9n-1
