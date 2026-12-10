@@ -21,7 +21,7 @@ Például nem csak azt írja le, hogy mi a les szabálya, hanem azt magyarázza 
 
 - [1. heti FigJam – Problémafeltárás](https://www.figma.com/board/jQJhvdAnfUg31RKnUmnaFs/Football-Explained-–-01-–-Problémafeltárás?node-id=0-1&p=f&t=r24YlEuFY5GXyu9n-0)
 - [Közös FigJam – Kutatás, versenytárselemzés, brief, user flow és döntési napló](https://www.figma.com/board/j74FUsuklKD5gosF69GUOy/Football-Explained-%E2%80%93-02-%E2%80%93-Kutat%C3%A1s?node-id=0-1&t=r24YlEuFY5GXyu9n-1)
-- [Figma Design – Mobile App és kattintható prototípus](https://www.figma.com/design/whTXqnORInKhxX3cO2vVx4/Football-Explained-–-Mobile-App)
+- [Figma Design – Mobile App](https://www.figma.com/design/whTXqnORInKhxX3cO2vVx4/Football-Explained-–-Mobile-App) – a kattintható prototípus innen indítható.
 
 ## A működés alapötlete
 
