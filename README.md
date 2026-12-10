@@ -12,17 +12,13 @@ Azok a nézők, akik kevésbé ismerik a labdarúgás szabályait, sokszor nehez
 - Olyan nézők, akik gyors magyarázatot szeretnének a szabálykönyv hosszadalmas olvasása helyett
 
 ## A tervezett megoldás
-Egy egyszerű mobilalkalmazás, amelyben a felhasználó:
-1. Kiválaszt egy témakört a kezdőképernyőn.
-2. Megkeresi az adott játékhelyzetet.
-3. Rövid, közérthető magyarázatot olvas a döntésről.
-4. Egy egyszerű vizuális példán keresztül is megértheti a szabályt.
+Egy egyszerű mobilalkalmazás, amelyben a felhasználó kiválaszt egy témakört, megkeresi az adott játékhelyzetet, rövid magyarázatot olvas, majd egy vizuális példán keresztül is megértheti a szabályt.
 
 ## Tervezési alapelvek
-- Szakmai kifejezések helyett közérthető megfogalmazás
+- Közérthető megfogalmazás
 - Rövid, gyorsan átolvasható magyarázatok
-- Szöveges magyarázatokat kiegészítő vizuális példák
-- Egyértelmű navigáció és következetes felület
+- Vizuális példák
+- Egyértelmű navigáció
 
 ## Figma-prototípus
 [A Football Explained Figma-terv megnyitása](https://www.figma.com/design/whTXqnORInKhxX3cO2vVx4/Football-Explained-–-Mobile-App)
@@ -36,7 +32,7 @@ Egy egyszerű mobilalkalmazás, amelyben a felhasználó:
 - [Prototípus leírása](prototype/prototype-scope.md)
 
 ## A kutatás korlátai
-A dokumentáció külön kezeli a kezdeti problémafelvetést, a tervezési feltételezéseket és a tényleges felhasználói visszajelzéseket. Nem tüntet fel nem végzett interjúkat vagy használhatósági teszteket valós kutatási eredményként. A jelenlegi koncepció ezért első tervezési iránynak tekinthető, amely további felhasználói tesztelést igényel.
+A dokumentáció külön kezeli a kezdeti problémafelvetést, a tervezési feltételezéseket és a tényleges felhasználói visszajelzéseket. Nem tüntet fel nem végzett interjúkat vagy használhatósági teszteket valós kutatási eredményként. A jelenlegi koncepció első tervezési iránynak tekinthető, amely további felhasználói tesztelést igényel.
 
-## Korlátok és további fejlesztési lehetőségek
-A koncepció a leggyakoribb játékhelyzetekre összpontosít, nem dolgozza fel a labdarúgás összes szabályát. Következő lépésként alkalmi futballnézőkkel végzett tesztelésre lenne szükség. Ennek során meg lehetne figyelni, hogy a felhasználók milyen gyorsan találják meg a keresett magyarázatot, illetve mennyire értik meg azt.
+## További fejlesztési lehetőségek
+A koncepció a leggyakoribb játékhelyzetekre összpontosít, nem dolgozza fel a labdarúgás összes szabályát. Következő lépésként alkalmi futballnézőkkel végzett tesztelésre lenne szükség.
