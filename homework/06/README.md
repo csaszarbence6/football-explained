@@ -1,6 +1,6 @@
 ---
 week: 6
-neptun: PÓTOLD_A_SAJÁT_KÓDOD
+neptun: WD7TOP
 ---
 
 # 6. hét – Wireframe
