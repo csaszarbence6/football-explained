@@ -3,17 +3,30 @@ week: 3
 neptun: WD7TOP
 ---
 
-# 3. hét – Versenytársak áttekintése
+# 3. hét – Hasonló alkalmazások és versenytársak
 
-Megnéztem, milyen lehetősége van jelenleg annak, aki szeretne utánanézni egy futballszabálynak.
+Olyan alkalmazásokat néztem meg, amelyekben a felhasználó élő futballmérkőzéseket tud követni.
 
-Elsőként az IFAB hivatalos szabálykönyve jut eszembe. Ez megbízható forrás, viszont elég részletes, és egy kezdő nézőnek nem mindig könnyű benne gyorsan megtalálni a választ.
+## FotMob
 
-A másik lehetőség a különböző videós magyarázatok és cikkek. Ezek sokszor könnyebben érthetők, főleg ha képpel vagy visszajátszással mutatják be az adott helyzetet. Viszont a tartalom több különböző oldalon van, és nem mindig egyszerű megtalálni a konkrét szituációt.
+A FotMob élő eredményeket, meccsstatisztikákat és szöveges közvetítést is kínál. A mérkőzésoldalán az események követhetők, és az alkalmazás frissítései között már a sárga és piros lapok okának megjelenítése is szerepel.
 
-A Football Explained ezek közé a megoldások közé illeszkedne: nem szeretné a hivatalos szabálykönyvet kiváltani, inkább gyors és egyszerű magyarázatot adna a gyakori helyzetekre.
+Forrás: https://apps.apple.com/us/app/fotmob-soccer-live-scores/id488575683
 
-A tervezésnél ezért a rövid szövegekre, az ábrákra és az egyszerű kategóriákra helyezném a hangsúlyt.
+## Sofascore
 
-Figma:
-https://www.figma.com/design/whTXqnORInKhxX3cO2vVx4/Football-Explained-–-Mobile-App
+A Sofascore szintén élő eredmények és mérkőzésadatok követésére használható, részletes statisztikákkal és meccsközvetítéssel.
+
+Forrás: https://www.sofascore.com/
+
+## Hivatalos szabálymagyarázat
+
+Az IFAB szabálykönyve megbízható kiindulópont, ha valaki pontosan szeretné megismerni a szabályokat. Viszont egy konkrét meccshelyzet gyors megértéséhez a teljes szabályszöveg sokszor túl részletes lehet.
+
+Forrás: https://www.theifab.com/laws/
+
+## Miben lenne más a Football Explained?
+
+A hasonló eredménykövető alkalmazások főleg azt mutatják meg, hogy mi történt a mérkőzésen: gól, csere, lap vagy más esemény. A Football Explained ötlete az, hogy a néző a következő kérdésre is választ kapjon: **miért történt mindez ebben a konkrét szituációban?**
+
+Nem egy újabb eredménykövető alkalmazást szeretnék készíteni, hanem az események megértését segítő kiegészítő felületet.

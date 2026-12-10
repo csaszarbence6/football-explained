@@ -5,21 +5,21 @@ neptun: WD7TOP
 
 # 9. hét – Döntések és összegzés
 
-A tervezés során több olyan döntést hoztam, ami meghatározza az alkalmazás működését és kinézetét.
+A tervezés során az volt a legfontosabb szempont, hogy az alkalmazás ne csak felsorolja a mérkőzés eseményeit, hanem segítsen megérteni azokat.
 
 | Döntés | Miért ezt választottam? |
 |---|---|
-| Mobilalkalmazás | Meccs közben is gyorsan elő lehet venni. |
-| Témakörök szerinti felépítés | Így nem kell hosszú szövegben keresgélni. |
-| Rövid magyarázatok | A felhasználó gyorsan szeretne választ kapni. |
-| Vizuális példák | Egy ábrán könnyebb elképzelni például egy leshelyzetet. |
-| Sötét háttér és zöld kiemelés | Sportos, letisztult megjelenést ad. |
+| Aktuális mérkőzés kiválasztása | A magyarázat mindig ahhoz a meccshez kapcsolódik, amit a felhasználó követ. |
+| Események időrendi listája | Könnyű megtalálni, mi történt a mérkőzésen. |
+| Eseményenkénti magyarázat | Nem általános szabályt mutat, hanem az adott szituáció okát próbálja elmagyarázni. |
+| Rövid szövegek | Meccs közben nincs idő hosszú leírásokat olvasni. |
+| Sötét háttér és zöld kiemelés | Sportos, átlátható megjelenést ad. |
 
 ## Ami még fejleszthető
 
-A jelenlegi koncepció csak néhány gyakori szituációt mutat be. Később több szabályt, részletesebb példákat és akár rövid animációkat is hozzá lehetne adni.
+A koncepció egyik fontos technikai kérdése az élő mérkőzésadatok elérése és az események megbízható feldolgozása. A magyarázatnak pontosan kell kapcsolódnia az adott eseményhez, különben félrevezető lehet.
 
-A következő fontos lépés a prototípus kipróbálása lenne olyan emberekkel, akik nem ismerik részletesen a futball szabályait. Így kiderülne, hogy valóban érthetőek-e a magyarázatok, illetve könnyen megtalálják-e a keresett helyzetet.
+A következő lépés az lenne, hogy a prototípust olyan nézőkkel próbáljam ki, akik nem ismerik részletesen a futball szabályait. Megnézném, hogy megtalálják-e a keresett eseményt, és érthető-e számukra a hozzá tartozó magyarázat.
 
 Figma:
 https://www.figma.com/design/whTXqnORInKhxX3cO2vVx4/Football-Explained-–-Mobile-App

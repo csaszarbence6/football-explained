@@ -7,35 +7,39 @@ neptun: WD7TOP
 
 ## Mit szeretnék megtudni?
 
-Arra vagyok kíváncsi, hogy az alkalmi futballnézőknek mely játékvezetői döntések okoznak gondot, és hogyan próbálják megérteni azokat.
+Arra vagyok kíváncsi, hogy meccsnézés közben milyen helyzeteknél merül fel a nézőkben, hogy „miért történt ez?”, és milyen magyarázat segítene nekik.
 
 Például:
-- Nem világos számukra, hogy egy adott szituáció les volt-e.
-- Nem értik, miért ítélt a bíró szabadrúgást vagy büntetőt.
-- Nem tudják, miért avatkozott közbe a VAR.
-- A szabálymagyarázat túl hosszú vagy nehezen értelmezhető számukra.
+- Miért fújt lest a játékvezető annál a támadásnál?
+- Miért kapott sárga vagy piros lapot az adott játékos?
+- Miért nézi vissza a VAR a szituációt?
+- Miért állt meg a játék, és mi következik ezután?
+- Miért cserélt az edző egy adott játékhelyzetben?
 
 ## Kiinduló feltételezéseim
 
-Úgy gondolom, hogy a nézők szívesebben olvasnának egy rövid, egyszerű magyarázatot, mint egy hosszú szabálykönyvi leírást. Szerintem egy pályarajz vagy egy konkrét példa sokat segíthet, főleg a leshelyzeteknél.
+Szerintem a nézőknek nem egy teljes szabálykönyvre van szükségük meccs közben, hanem arra, hogy az adott szituációt értsék meg. Fontos lehet, hogy a magyarázat az aktuális mérkőzéshez kapcsolódjon, ne csak egy általános szabályt írjon le.
 
-Ezek egyelőre csak feltételezések, amelyeket valódi nézőkkel is érdemes lenne ellenőrizni.
+Azt is feltételezem, hogy rövid szöveg és egy egyszerű ábra vagy visszajátszás-jellegű vizuális magyarázat könnyebben befogadható, mint egy hosszú leírás.
+
+Ezek egyelőre feltételezések, amelyeket valódi nézőkkel is ellenőrizni kellene.
 
 ## Tervezett módszer
 
-A legjobb megoldásnak néhány rövid beszélgetést tartanék olyan emberekkel, akik rendszeresen vagy alkalmanként néznek focit. A beszélgetés során konkrét példákat kérdeznék tőlük, nem csak azt, hogy tetszik-e nekik az ötlet.
+Rövid beszélgetéseket készítenék olyan emberekkel, akik különböző gyakorisággal néznek futballt. Konkrét mérkőzéshelyzetekről kérdezném őket, és arról, hogyan próbálják megérteni azokat.
 
-A jelenlegi anyagban öt különböző nézői profillal készült szimulált válaszok szerepelnek. Ezek segítettek összeszedni, milyen problémák merülhetnek fel, de nem helyettesítik a valódi interjúkat.
+Az előzetes ötleteléshez öt eltérő nézői profillal szimulált válaszokat állítottam össze. Ezek nem valódi résztvevők válaszai, inkább arra jók, hogy átgondoljam, milyen témákat lenne érdemes vizsgálni.
 
 ## Kérdések, amelyeket feltennék
 
 - Milyen gyakran nézel focit?
-- Volt olyan bírói döntés, amit nem értettél?
-- Ilyenkor honnan próbáltad kideríteni, mi történt?
-- Melyik helyzetet a legnehezebb megérteni?
-- Inkább szöveges magyarázatot vagy képes példát néznél meg?
-- Használnál egy ilyen alkalmazást meccs közben?
+- Volt olyan meccs, ahol nem értetted, hogy miért történt egy adott döntés?
+- Milyen eseményeknél szoktál magyarázatot keresni?
+- Ilyenkor megkérdezel valakit, rákeresel, vagy egyszerűen tovább nézed a meccset?
+- Hasznos lenne, ha az alkalmazás az adott mérkőzés eseményeihez adna magyarázatot?
+- Inkább rövid szöveget, ábrát vagy videós példát néznél meg?
+- Meccs közben mennyi időt szánnál egy magyarázat elolvasására?
 
 ## Mire figyelnék?
 
-Arra, hogy mely problémák ismétlődnek, és hogy a felhasználók milyen formában szeretnének választ kapni. A válaszokat név nélkül lehetne összefoglalni.
+Arra, hogy a nézők mely eseményeknél bizonytalanok, és hogy a konkrét meccshez kapcsolódó magyarázat valóban többet ad-e nekik, mint egy általános szabályleírás.

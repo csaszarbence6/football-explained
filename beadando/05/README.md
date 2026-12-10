@@ -5,31 +5,33 @@ neptun: WD7TOP
 
 # 5. hét – Oldaltérkép és felhasználói folyamat
 
-Összeszedtem, milyen fő részekből állna az alkalmazás, és hogyan jutna el a felhasználó a keresett magyarázatig.
+Az alkalmazás felépítését úgy gondoltam végig, hogy a felhasználó minél gyorsabban eljusson az éppen követett mérkőzéshez és az őt érdeklő esemény magyarázatához.
 
 ## Oldaltérkép
 
-- **Kezdőlap**
-  - Gyakori játékhelyzetek
-  - Témakörök
-- **Témakörök**
-  - Les
-  - Szabálytalanság
-  - Sárga és piros lap
-  - VAR
-- **Játékhelyzet**
-  - Rövid magyarázat
-  - Vizuális példa
-  - Kapcsolódó szabály
-- **Kedvencek**
+- **Mérkőzések**
+  - Élő mérkőzések
+  - Közelgő mérkőzések
+- **Mérkőzés nézete**
+  - Csapatok és eredmény
+  - Játékidő
+  - Események időrendben
+- **Esemény részletei**
+  - Mi történt?
+  - Miért történt?
+  - A döntés vagy szituáció háttere
+  - Kapcsolódó szabály vagy taktikai magyarázat
+- **További információ**
+  - Rövid ábra vagy vizuális példa
+  - Kapcsolódó események
 
-## Felhasználói folyamat
+## Fő felhasználói folyamat
 
 1. A felhasználó megnyitja az alkalmazást.
-2. Kiválasztja, hogy milyen döntésre kíváncsi.
-3. Megnyitja a konkrét játékhelyzetet.
-4. Elolvassa a rövid magyarázatot.
-5. Megnézi a hozzá tartozó ábrát vagy példát.
-6. Visszaléphet, és másik helyzetet is kiválaszthat.
+2. Kiválasztja az aktuális mérkőzést.
+3. Megnézi a meccs eseményeit.
+4. Rákattint egy olyan eseményre, amit nem ért.
+5. Elolvassa, hogy mi történt, és miért született az adott döntés.
+6. Visszatérhet a mérkőzés nézetéhez, és követheti tovább a meccset.
 
-Arra figyeltem, hogy ne legyen túl sok lépés a keresésben. Az alkalmazást akár meccs közben is használhatják, ezért fontos, hogy a felhasználó gyorsan eljusson a válaszig.
+A legfontosabb, hogy a magyarázat mindig az adott mérkőzéshez és eseményhez kapcsolódjon, ne csak egy általános szabályt mutasson.

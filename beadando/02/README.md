@@ -5,15 +5,13 @@ neptun: WD7TOP
 
 # 2. hét – Kutatás
 
-A kutatásnál arra kerestem a választ, hogy a focit néző, de a szabályokat nem feltétlenül ismerő emberek mely döntéseket nem értik, és milyen magyarázat lenne számukra hasznos.
+A kutatásnál azt szerettem volna jobban megérteni, hogy a futballnézők meccs közben milyen eseményeket nem értenek, és milyen segítség lenne számukra hasznos.
 
-Öt különböző nézői típust vettem alapul, és ezekhez készítettem szimulált válaszokat. Ezek inkább a lehetséges problémák összegyűjtésére szolgálnak, nem valódi interjúk eredményei. A példák alapján összeírtam, milyen kérdéseket lenne érdemes feltenni egy tényleges beszélgetés során.
+Nem csak arra vagyok kíváncsi, hogy ismerik-e a szabályokat. Az is fontos, hogy egy konkrét mérkőzéshelyzetnél mit nem értenek: például miért állt meg a játék, miért kapott valaki lapot, vagy miért változott meg a játékvezető döntése a VAR után.
 
-A részletesebb anyagok:
+Az előzetes ötleteléshez öt különböző nézői profillal készítettem szimulált válaszokat. Ezek nem valódi interjúk, hanem arra szolgálnak, hogy összeszedjem, milyen problémák merülhetnek fel, és mit lenne érdemes valódi nézőktől megkérdezni.
+
 - [Kutatási terv](kutatási%20terv.md)
-- [Interjúpéldák és összegzés](interjúk%20összefoglalója.md)
+- [Szimulált válaszok és összegzés](interjúk%20összefoglalója.md)
 
-A legfontosabb kiinduló gondolat az volt, hogy a magyarázat legyen rövid, könnyen megtalálható és lehetőleg képpel is segítse a megértést.
-
-Figma:
-https://www.figma.com/design/whTXqnORInKhxX3cO2vVx4/Football-Explained-–-Mobile-App
+A legfontosabb kérdés számomra az, hogy a nézőnek az adott mérkőzés eseményéről kell-e több információ, vagy inkább a mögötte lévő szabályt és taktikai okot szeretné megérteni.

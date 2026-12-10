@@ -5,28 +5,29 @@ neptun: WD7TOP
 
 # 4. hét – Projekt brief és ötletelés
 
-## Projekt röviden
+## A projekt röviden
 
 **Név:** Football Explained
 
-**Miről szól?** Egy olyan mobilalkalmazásról, ami segít megérteni a gyakori játékvezetői döntéseket.
+**Ötlet:** Egy olyan mobilalkalmazás, amely az éppen zajló futballmérkőzés eseményeit magyarázza el a nézőnek.
 
-**Milyen problémát oldana meg?** Sok néző nem ismeri részletesen a szabályokat, ezért nem mindig érti, hogy egy adott szituációban miért született az adott döntés.
+**Probléma:** A néző látja, hogy történik valami a pályán, de nem mindig érti, miért történt. Például nem világos, miért fújt a bíró, miért kapott valaki lapot, vagy miért vizsgál egy esetet a VAR.
 
-**Kiknek készülne?** Elsősorban alkalmi futballnézőknek és azoknak, akik most kezdenek jobban érdeklődni a sport iránt.
+**Célcsoport:** Alkalmi nézők, új szurkolók és azok, akik szeretnék jobban követni a mérkőzés eseményeit.
 
-**Mit tudna?** A felhasználó kiválaszt egy témát, például lest vagy szabálytalanságot, majd rövid magyarázatot és egy vizuális példát kap.
+**Cél:** A felhasználó az aktuális meccs eseményei között kiválasztja azt, amit nem ért, és rövid, az adott helyzethez kapcsolódó magyarázatot kap.
 
-## Ötletelés
+## Ötletelés – milyen funkciók lehetnének?
 
-Több lehetséges funkció is eszembe jutott:
-1. Külön kategória a gyakori játékhelyzeteknek.
-2. Rövid, egyszerű szabálymagyarázatok.
-3. Pályarajzok és vizuális példák.
-4. Rövid animációk a bonyolultabb helyzetekhez.
-5. „Miért fújt a bíró?” gyorskereső.
-6. Kvíz a szabályok gyakorlására.
-7. Kedvencek, hogy a hasznos magyarázatokat el lehessen menteni.
-8. Kapcsolódó szabályok megjelenítése.
+1. Aktuális mérkőzés kiválasztása.
+2. Élő meccsnézet eredménnyel és játékidővel.
+3. A fontosabb események listája időrendben.
+4. Az esemény megnyitása után magyarázat arról, hogy mi történt.
+5. Játékvezetői döntések és VAR-helyzetek részletesebb magyarázata.
+6. Taktikai események, például egy formációváltás vagy csere okának bemutatása.
+7. Rövid ábrák a nehezebben elképzelhető szituációkhoz.
+8. Lehetőség további háttérinformáció megnyitására.
 
-Első körben a kategóriákra, a rövid magyarázatokra és a vizuális példákra koncentrálnék. Ezek adják az alkalmazás lényegét, a többi funkció később is hozzáadható.
+## Első verzió
+
+Első körben a meccs kiválasztására, az események listájára és az eseményhez tartozó magyarázatra koncentrálnék. Szerintem ez adja az ötlet lényegét. A többi funkció később bővíthető.

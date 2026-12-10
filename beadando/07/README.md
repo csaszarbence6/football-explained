@@ -5,22 +5,25 @@ neptun: WD7TOP
 
 # 7. hét – Prototípus és tesztelési feladat
 
-A prototípus fő folyamatát egy leshelyzet példáján keresztül lehet bemutatni:
+A prototípus fő folyamatát egy konkrét mérkőzéshelyzeten keresztül szeretném bemutatni.
 
-Kezdőképernyő → Les kiválasztása → Magyarázat → Vizuális példa.
+## Bemutatandó felhasználói folyamat
+
+Mérkőzés kiválasztása → Élő meccsnézet → Egy esemény kiválasztása → Az esemény magyarázata.
 
 ## Tesztelési feladat
 
-„Képzeld el, hogy egy mérkőzésen a játékvezető lest ítél, de nem érted, miért. Keresd meg az alkalmazásban a les magyarázatát, és mondd el, mit értettél meg belőle.”
+„Képzeld el, hogy nézel egy mérkőzést, és a játékvezető megállítja a játékot egy lesgyanús szituáció miatt. Az alkalmazásban keresd meg az adott eseményt, és próbáld meg kideríteni, hogy miért született a döntés.”
 
 ## Mire figyelnék a teszt során?
 
-- Könnyen megtalálja-e a felhasználó a les témakört?
-- Érthetőek-e a menüpontok?
-- Megérti-e a magyarázatot?
-- Segít-e az ábra a helyzet elképzelésében?
+- Megtalálja-e a felhasználó a mérkőzést?
+- Egyértelmű-e számára az események listája?
+- Megérti-e, hogy melyik eseményre kattintva kap magyarázatot?
+- A magyarázatból kiderül-e, hogy az adott esetben miért született a döntés?
+- Vissza tud-e térni egyszerűen a meccs követéséhez?
 
-Ez egy tervezett tesztfeladat. A tényleges teszt eredményeit csak akkor lehet rögzíteni, ha valaki végig is próbálta a prototípust.
- 
+A fenti feladat a prototípus tesztelésére szolgál. Eredményeket csak tényleges teszt után lehet rögzíteni.
+
 Figma:
 https://www.figma.com/design/whTXqnORInKhxX3cO2vVx4/Football-Explained-–-Mobile-App

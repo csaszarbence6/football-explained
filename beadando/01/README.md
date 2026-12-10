@@ -5,15 +5,17 @@ neptun: WD7TOP
 
 # 1. hét – Téma és probléma
 
-A projektem témája a futballszabályok és a játékvezetői döntések érthetőbb bemutatása lett.
+A projektem egy olyan alkalmazás, amely meccs közben segít megérteni, hogy mi történik a pályán, és miért történik egy adott esemény.
 
-Azért ezt választottam, mert meccsnézés közben sokszor előfordul, hogy a nézők nem értik, miért állította meg a játékot a bíró, vagy miért hozott meg egy adott döntést. Ilyenkor általában valakitől kérdeznek, vagy utólag próbálnak rákeresni a szabályra.
+Sokszor előfordul, hogy valaki nézi a mérkőzést, de nem teljesen érti, hogy egy szituációban miért fújt a bíró, miért kapott egy játékos lapot, miért állt meg a játék, vagy miért avatkozott közbe a VAR. Ilyenkor általában megkérdez valakit, vagy megpróbálja később kikeresni a választ.
 
-Elsősorban az alkalmi nézőket és azokat céloznám meg, akik szeretik a focit, de nem ismerik részletesen a szabályokat.
+**A célom:** egy olyan mobilalkalmazás megtervezése, ahol a felhasználó kiválasztja az aktuális mérkőzést, és az ott történő eseményekhez kap rövid, érthető magyarázatokat.
 
-Az alkalmazás lényege az lenne, hogy néhány kattintással el lehessen jutni egy rövid magyarázathoz. Egy egyszerű ábra is segítene megérteni például egy leshelyzetet.
+Nem általános szabálymagyarázatokat szeretnék készíteni, hanem az adott meccs konkrét eseményeit akarom kontextusba helyezni. Például egy lesnél azt, hogy az adott támadásnál miért született a döntés.
 
-Szerintem akkor működik jól az ötlet, ha a felhasználó gyorsan megtalálja a keresett helyzetet, és a magyarázat után már érti, hogy miért született az adott döntés.
+Elsősorban azoknak szólna, akik szeretik a focit, de nem ismerik részletesen a szabályokat vagy a játék taktikai hátterét.
+
+Szerintem akkor működik jól az ötlet, ha a néző néhány másodperc alatt megtalálja az adott eseményt, és megérti, hogy miért történt.
 
 Figma:
 https://www.figma.com/design/whTXqnORInKhxX3cO2vVx4/Football-Explained-–-Mobile-App
