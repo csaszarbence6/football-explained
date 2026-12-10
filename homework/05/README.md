@@ -1,6 +1,6 @@
 ---
 week: 5
-neptun: PÓTOLD_A_SAJÁT_KÓDOD
+neptun: WD7TOP
 ---
 
 # 5. hét – Információs architektúra és felhasználói folyamat
