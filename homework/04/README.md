@@ -1,6 +1,6 @@
 ---
 week: 4
-neptun: PÓTOLD_A_SAJÁT_KÓDOD
+neptun: WD7TOP
 ---
 
 # 4. hét – Projekt brief és ötletelés
