@@ -1,6 +1,6 @@
 ---
 week: 2
-neptun: PÓTOLD_A_SAJÁT_KÓDOD
+neptun: WD7TOP
 ---
 
 # Kutatási terv
@@ -23,19 +23,21 @@ Annak megértése, hogy:
 
 Ezek hipotézisek, amelyeket kutatással kell ellenőrizni.
 
-## Tervezett módszer
-Rövid, félig strukturált interjúk alkalmi futballnézőkkel. A beszélgetés során konkrét példákat kell kérni, nem csak általános véleményt.
+## Módszer és jelenlegi státusz
+A téma előzetes feltárásához öt eltérő nézői profilt modelleztem AI segítségével, és ezekhez szimulált kérdés-válasz beszélgetéseket készítettem. Ez a módszer alkalmas lehetséges problémák és interjúkérdések előzetes átgondolására, azonban nem tekinthető tényleges résztvevőkkel végzett kvalitatív kutatásnak.
+
+A valódi kutatási validáláshoz 3–5 alkalmi futballnézővel készített rövid, félig strukturált interjú szükséges. A beszélgetések során konkrét példákat kell kérni, nem csak általános véleményt.
 
 ## Lehetséges interjúkérdések
 - Milyen gyakran nézel futballmérkőzéseket?
 - Volt mostanában olyan játékvezetői döntés, amelyet nem értettél?
 - Mit tettél, hogy megértsd, mi történt?
 - Melyik helyzet a legzavaróbb: les, szabálytalanság, lap vagy VAR?
-- Milyen magyarázat segítene: rövid szöveg, kép, animáció?
+- Milyen magyarázat segítene: rövid szöveg, kép vagy animáció?
 - Használnál-e ilyen alkalmazást mérkőzés közben?
 
 ## Adatkezelés
-A válaszokat név nélkül, összesítve érdemes rögzíteni. Hangfelvétel csak az interjúalany kifejezett hozzájárulásával készülhet.
+A valódi válaszokat név nélkül, összesítve érdemes rögzíteni. Hangfelvétel csak az interjúalany kifejezett hozzájárulásával készülhet.
 
 ## A kutatás lezárásának feltétele
-A visszatérő problémák és igények azonosítása, majd ezek összevetése a kezdeti feltételezésekkel. A megállapításokat csak a ténylegesen összegyűjtött válaszok támaszthatják alá.
+A visszatérő problémák és igények azonosítása, majd ezek összevetése a kezdeti feltételezésekkel. Az AI-szimulációból származó meglátásokat és a valódi résztvevőktől származó megállapításokat külön kell kezelni.
