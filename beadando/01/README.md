@@ -18,4 +18,4 @@ Elsősorban azoknak szólna, akik szeretik a focit, de nem ismerik részletesen 
 Szerintem akkor működik jól az ötlet, ha a néző néhány másodperc alatt megtalálja az adott eseményt, és megérti, hogy miért történt.
 
 Figma:
-https://www.figma.com/design/whTXqnORInKhxX3cO2vVx4/Football-Explained-–-Mobile-App
+[https://www.figma.com/design/whTXqnORInKhxX3cO2vVx4/Football-Explained-–-Mobile-App](https://www.figma.com/board/jQJhvdAnfUg31RKnUmnaFs/Football-Explained-–-01-–-Problémafeltárás?node-id=0-1&p=f&t=r24YlEuFY5GXyu9n-0)
