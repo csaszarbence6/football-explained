@@ -1,6 +1,6 @@
 ---
 week: 8
-neptun: PÓTOLD_A_SAJÁT_KÓDOD
+neptun: WD7TOP
 ---
 
 # 8. hét – UI-tervezés
