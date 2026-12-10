@@ -1,38 +1,27 @@
-# Football Explained
-**UX/UI tervezési projekt**
+# Football Explained – UX/UI projekt
 
-A Football Explained egy mobilalkalmazás-koncepció, amely rövid, közérthető magyarázatokkal és egyszerű vizuális példákkal segít a futballnézőknek megérteni a mérkőzéseken előforduló gyakori játékhelyzeteket és játékvezetői döntéseket.
+Ez a GitHub-repozitórium a Football Explained UX/UI tervezési projektjének heti feladatait és kapcsolódó dokumentumait tartalmazza.
 
-## A probléma
-Azok a nézők, akik kevésbé ismerik a labdarúgás szabályait, sokszor nehezen értik meg például a leshelyzeteket, szabálytalanságokat, figyelmeztetéseket vagy a VAR-döntéseket. Emiatt nem mindig világos számukra, miért állította meg a játékvezető a mérkőzést, vagy miért hozott meg egy adott döntést.
+A projekt célja egy olyan mobilalkalmazás megtervezése, amely közérthető magyarázatokkal segít a futballnézőknek megérteni a játékvezetői döntéseket.
 
-## Célcsoport
-- Alkalmi futballnézők
-- A szabályokat még tanuló, új szurkolók
-- Olyan nézők, akik gyors magyarázatot szeretnének a szabálykönyv hosszadalmas olvasása helyett
+## Heti feladatok
 
-## A tervezett megoldás
-Egy egyszerű mobilalkalmazás, amelyben a felhasználó kiválaszt egy témakört, megkeresi az adott játékhelyzetet, rövid magyarázatot olvas, majd egy vizuális példán keresztül is megértheti a szabályt.
+- [01 – Probléma és célok](homework/01/README.md)
+- [02 – Felhasználói kutatás](homework/02/README.md)
+- [03 – Versenytárselemzés](homework/03/README.md)
+- [04 – Projekt brief és ötletelés](homework/04/README.md)
+- [05 – Információs architektúra és user flow](homework/05/README.md)
+- [06 – Wireframe](homework/06/README.md)
+- [07 – Prototípus és tesztelési forgatókönyv](homework/07/README.md)
+- [08 – UI-tervezés](homework/08/README.md)
+- [09 – Döntési napló és véglegesítés](homework/09/README.md)
 
-## Tervezési alapelvek
-- Közérthető megfogalmazás
-- Rövid, gyorsan átolvasható magyarázatok
-- Vizuális példák
-- Egyértelmű navigáció
+## Figma
 
-## Figma-prototípus
-[A Football Explained Figma-terv megnyitása](https://www.figma.com/design/whTXqnORInKhxX3cO2vVx4/Football-Explained-–-Mobile-App)
+[Football Explained – Mobile App](https://www.figma.com/design/whTXqnORInKhxX3cO2vVx4/Football-Explained-–-Mobile-App)
 
-## A projekt anyagai
-- [Prezentációs vázlat](presentation/presentation-outline.md)
-- [Előadói jegyzet](presentation/speaker-notes.md)
-- [Kutatási megközelítés](research/research-approach.md)
-- [Proto-persona](research/persona.md)
-- [Felhasználói út](research/user-journey.md)
-- [Prototípus leírása](prototype/prototype-scope.md)
+## A projektről
 
-## A kutatás korlátai
-A dokumentáció külön kezeli a kezdeti problémafelvetést, a tervezési feltételezéseket és a tényleges felhasználói visszajelzéseket. Nem tüntet fel nem végzett interjúkat vagy használhatósági teszteket valós kutatási eredményként. A jelenlegi koncepció első tervezési iránynak tekinthető, amely további felhasználói tesztelést igényel.
+A projekt a futballszabályok és a játékvezetői döntések megértését szeretné egyszerűbbé tenni. A tervezett alkalmazás rövid magyarázatokat és vizuális példákat használ a les, a szabálytalanságok, a lapok és a VAR-helyzetek bemutatására.
 
-## További fejlesztési lehetőségek
-A koncepció a leggyakoribb játékhelyzetekre összpontosít, nem dolgozza fel a labdarúgás összes szabályát. Következő lépésként alkalmi futballnézőkkel végzett tesztelésre lenne szükség.
+**Megjegyzés:** A heti feladatleírásokban a ténylegesen elkészült munka és a még hiányzó részek elkülönítve szerepelnek. Nem állítok nem elvégzett interjúkat vagy teszteléseket kész kutatási eredményként.
