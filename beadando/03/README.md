@@ -30,3 +30,6 @@ Forrás: https://www.theifab.com/laws/
 A hasonló eredménykövető alkalmazások főleg azt mutatják meg, hogy mi történt a mérkőzésen: gól, csere, lap vagy más esemény. A Football Explained ötlete az, hogy a néző a következő kérdésre is választ kapjon: **miért történt mindez ebben a konkrét szituációban?**
 
 Nem egy újabb eredménykövető alkalmazást szeretnék készíteni, hanem az események megértését segítő kiegészítő felületet.
+
+FigJam – a 3. heti versenytárselemzés a 2. heti kutatási board jobb oldalán található:
+https://www.figma.com/board/j74FUsuklKD5gosF69GUOy/Football-Explained-%E2%80%93-02-%E2%80%93-Kutat%C3%A1s?node-id=0-1&t=r24YlEuFY5GXyu9n-1
