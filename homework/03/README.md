@@ -1,6 +1,6 @@
 ---
 week: 3
-neptun: PÓTOLD_A_SAJÁT_KÓDOD
+neptun: WD7TOP
 ---
 
 # 3. hét – Versenytárselemzés
