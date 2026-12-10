@@ -31,3 +31,6 @@ neptun: WD7TOP
 ## Első verzió
 
 Első körben a meccs kiválasztására, az események listájára és az eseményhez tartozó magyarázatra koncentrálnék. Szerintem ez adja az ötlet lényegét. A többi funkció később bővíthető.
+
+FigJam – a 4. heti projekt brief és ötletelés a közös board jobb oldalán található:
+https://www.figma.com/board/j74FUsuklKD5gosF69GUOy/Football-Explained-%E2%80%93-02-%E2%80%93-Kutat%C3%A1s?node-id=0-1&t=r24YlEuFY5GXyu9n-1
