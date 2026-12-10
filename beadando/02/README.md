@@ -15,3 +15,6 @@ Az előzetes ötleteléshez öt különböző nézői profillal készítettem sz
 - [Szimulált válaszok és összegzés](interjúk%20összefoglalója.md)
 
 A legfontosabb kérdés számomra az, hogy a nézőnek az adott mérkőzés eseményéről kell-e több információ, vagy inkább a mögötte lévő szabályt és taktikai okot szeretné megérteni.
+
+FigJam – kutatási board:
+https://www.figma.com/board/j74FUsuklKD5gosF69GUOy/Football-Explained-%E2%80%93-02-%E2%80%93-Kutat%C3%A1s?node-id=0-1&t=r24YlEuFY5GXyu9n-1
