@@ -1,6 +1,6 @@
 ---
 week: 9
-neptun: PÓTOLD_A_SAJÁT_KÓDOD
+neptun: WD7TOP
 ---
 
 # 9. hét – Döntési napló és véglegesítés
