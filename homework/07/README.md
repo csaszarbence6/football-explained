@@ -1,6 +1,6 @@
 ---
 week: 7
-neptun: PÓTOLD_A_SAJÁT_KÓDOD
+neptun: WD7TOP
 ---
 
 # 7. hét – Kattintható prototípus és tesztelési forgatókönyv
