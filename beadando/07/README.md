@@ -25,5 +25,5 @@ Végigkattintottam a teljes folyamatot. A négy képernyő közötti navigáció
 
 Ez egy saját prototípus-ellenőrzés volt, nem külső résztvevőkkel végzett használhatósági teszt. A következő lépés az lenne, hogy néhány alkalmi futballnézővel is kipróbáljam.
 
-Figma – kattintható prototípus:
+Figma Design fájl – a kattintható prototípus a Present/Play nézetből indítható:
 https://www.figma.com/design/whTXqnORInKhxX3cO2vVx4/Football-Explained-–-Mobile-App
